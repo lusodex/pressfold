@@ -2,7 +2,7 @@
 
 A self-directed portfolio project for a fictional zine printer. Customers can preview an A5 booklet, compare paper stocks and print an itemized estimate. The same calculator runs on two storefronts.
 
-[Case study](portfolio/case-study.md) · [Watch the 38-second walkthrough](https://lusodex.github.io/pressfold/portfolio/pressfold-walkthrough.mp4)
+[Watch the 38-second walkthrough](https://lusodex.github.io/pressfold/portfolio/pressfold-walkthrough.mp4) · [Case study](portfolio/case-study.md)
 
 ![Pressfold mobile calculator](portfolio/cover-wide.png)
 
