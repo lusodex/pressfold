@@ -1,0 +1,58 @@
+# Project-generated files
+.tools/
+node_modules/
+tmp/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+.envrc
+.npmrc
+.yarnrc.local.yml
+.netrc
+.netrw
+.pypirc
+.git-credentials
+.aws/
+.ssh/
+.kube/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+/private/
+
+# Local databases, logs, and editor files
+*.sqlite*
+*.db
+*.db-*
+*.db3*
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local dependencies, builds, and scratch files
+.cache/
+coverage/
+temp/
+*.zip
+*.7z
+*.tar
+*.tgz
+
+# Local prints and build output
+/output/
+/dist/

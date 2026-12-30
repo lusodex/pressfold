@@ -1,0 +1,78 @@
+.modal {
+  width: min(540px, calc(100% - 28px));
+  max-width: none;
+  border: 0;
+  padding: 0;
+  color: var(--ink);
+  background: var(--bg);
+  border-radius: var(--pf-radius, 18px);
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+  box-shadow: 0 12px 65px #16152638;
+}
+.modal::backdrop { background: #14152275; }
+.modal .close { width: 36px; height: 36px; top: 14px; right: 14px; background: var(--tint); }
+.modal-body { padding: 34px; }
+.modal h2, .printed h2 { margin: 0 28px 19px 0; font-size: 34px; font-weight: var(--pf-title-weight, 720); }
+.modal h3 { margin: 20px 0 5px; font-size: 17px; }
+.guide p { color: var(--muted); line-height: 1.5; }
+.guide p + p { margin-top: 16px; }
+.guide .example { color: var(--accent); background: var(--tint); padding: 16px; border-radius: var(--radius); }
+.stock-info { display: flex; gap: 18px; padding: 18px 0; border-top: 1px solid var(--line); }
+.stock-info:last-child { padding-bottom: 0; }
+.stock-info .swatch { flex: 0 0 38px; height: 42px; margin-top: 4px; }
+.stock-info h3 { margin-top: 0; }
+.stock-info small { display: block; margin-top: 8px; color: var(--accent); font-size: 14px; }
+.modal.zoom { width: min(1160px, calc(100% - 28px)); }
+.zoom .modal-body { padding: 0; }
+.zoom .preview { height: 90dvh; }
+.zoom .expand { display: none; }
+.zoom .close { background: white; }
+.zoom .book { transform: none; width: min(90cqw, 65cqh); }
+.zoom [data-view="spread"] .book { width: min(94cqw, 130cqh); transform: none; }
+
+.proof { width: min(610px, calc(100% - 28px)); }
+.sheet { font-size: 15px; }
+.sheet .imprint {
+  margin: 0 0 22px;
+  padding: 0 36px 16px 0;
+  border-bottom: 2px solid;
+  align-items: baseline;
+  color: var(--accent);
+}
+.imprint strong { font-size: 22px; letter-spacing: -.045em; }
+.imprint span { font-size: 13px; }
+.sheet dl { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+.sheet dt { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
+.sheet dd { font-weight: 650; }
+.sheet .grand { margin-top: 17px; border-top: 1px dashed var(--line); padding-top: 16px; font-size: 23px; letter-spacing: -.035em; }
+.sheet .average { text-align: right; color: var(--muted); font-size: 14px; }
+.sheet .notes { font-size: 13px; color: var(--muted); margin-top: 22px; }
+.notes p + p { margin-top: 6px; }
+.proof .primary { margin-top: 22px; }
+.printed { display: none; }
+@media screen and (max-height: 745px) {
+  .modal.proof .modal-body { padding-block: 21px; }
+  .proof .imprint { padding-bottom: 12px; margin-bottom: 16px; }
+  .proof .primary { margin-top: 15px; }
+}
+@media screen and (max-width: 550px) {
+  .modal:not(.zoom) .modal-body { padding: 20px 16px; }
+  .modal h2 { font-size: 28px; }
+  .guide p { font-size: 14px; }
+  .sheet { font-size: 14px; }
+  .sheet .imprint { padding-right: 40px; }
+  .imprint strong { font-size: 18px; }
+  .imprint span { font-size: 12px; }
+  .sheet .grand { font-size: 19px; }
+}
+@media print {
+  .widget .layout, .widget .guides, .widget .modal, .widget .modal::backdrop { display: none; }
+  .printed { display: block; margin: 6mm auto; max-width: 175mm; }
+  .printed .sheet { font-size: 12pt; break-inside: avoid; }
+  .printed .imprint { padding: 0 0 6mm; margin-bottom: 10mm; }
+  .printed h2 { font-size: 32pt; margin-bottom: 10mm; }
+  .printed dl { gap: 6mm; margin-bottom: 9mm; }
+  .printed .grand { font-size: 19pt; margin-top: 6mm; }
+  .printed .notes { border-top: 1px solid var(--line); margin-top: 15mm; padding-top: 5mm; }
+}

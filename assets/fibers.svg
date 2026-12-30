@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120">
+  <filter id="speckle">
+    <feTurbulence type="fractalNoise" baseFrequency=".44" numOctaves="4" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .15  0 0 0 0 .07  0 0 0 0 0  0 0 0 3 -1.41"/>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#speckle)"/>
+  <path fill="none" stroke="#67442b" stroke-width="1.8" opacity=".78" d="m33 26-2-4m14 43-5 2m40 28-3 3m30-38 2-3M50 1l5 3M12 80l1 4M8 18l5 1m62 8 2 2m11 46 2-3m-28-25-2-4"/>
+</svg>
